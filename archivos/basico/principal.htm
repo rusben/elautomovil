@@ -1,0 +1,41 @@
+<html>
+<head>
+<title>Untitled Document</title>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<script language="JavaScript">
+<!--
+function MM_controlSound(x, _sndObj, sndFile) { //v3.0
+  var i, method = "", sndObj = eval(_sndObj);
+  if (sndObj != null) {
+    if (navigator.appName == 'Netscape') method = "play";
+    else {
+      if (window.MM_WMP == null) {
+        window.MM_WMP = false;
+        for(i in sndObj) if (i == "ActiveMovie") {
+          window.MM_WMP = true; break;
+      } }
+      if (window.MM_WMP) method = "play";
+      else if (sndObj.FileName) method = "run";
+  } }
+  if (method) eval(_sndObj+"."+method+"()");
+  else window.location = sndFile;
+}
+//-->
+</script>
+</head>
+
+<body bgcolor="#FFFFFF" background="fondo_02.jpg" onLoad="MM_controlSound('play','document.CS983310753030','../sonido/red-rain_don%27t-give-up.mp3')">
+<div id="Layer1" style="position:absolute; left:0px; top:52px; width:707px; height:650px; z-index:1"> 
+  <center>
+    <br>
+    <br>
+    <iframe name="central" src="sa.htm" width="625" height="575" border="0"></iframe> 
+  </center>
+</div>
+<EMBED NAME='CS983310753030' SRC='../sonido/red-rain_don%27t-give-up.mp3' LOOP=true 
+AUTOSTART=false MASTERSOUND HIDDEN=true WIDTH=0 HEIGHT=0>
+</EMBED> 
+</body>
+
+
+</html>
